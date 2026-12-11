@@ -1,5 +1,5 @@
 
-# 👋 Olá, eu sou a Thalita Vitória.
+# 👋 Olá, eu sou Thalita Vitória.
 
 💻 Estudante de **Informática para Internet** no **IFPE**  
 🚀 Desenvolvedora em formação apaixonada por tecnologia e desenvolvimento web.  
