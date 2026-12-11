@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**thalitavitori-a/thalitavitori-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Olá, eu sou a Thalita Vitória
 
-Here are some ideas to get you started:
+💻 Estudante de **Informática para Internet** no **IFPE**  
+🚀 Desenvolvedora em formação apaixonada por tecnologia e desenvolvimento web.  
+📚 Sempre aprendendo, criando projetos e evoluindo um commit por vez.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+
+
+
